@@ -1,9 +1,10 @@
 # FlightDelays_ETL_Dashboard
 
->  **Remarque :** Le fichier **`flights.csv`** (plus de 100 Mo) **n'est pas inclus** dans ce dépôt GitHub.  
-> Merci de le télécharger manuellement depuis [Kaggle](https://www.kaggle.com/datasets/usdot/flight-delays) et de le placer dans le dossier :
-> ```
-> data/raw/flights.csv
+>  **Remarque :** Les fichiers CSV bruts ne sont pas inclus dans ce dépôt GitHub.
+Veuillez les télécharger manuellement depuis Kaggle :
+https://www.kaggle.com/datasets/usdot/flight-delays et les placer dans le dossier : data/raw/
+Les fichiers CSV nettoyés ne sont pas inclus non plus.
+Pour les générer, exécutez le script  : python transform.py
 > ```
 
 ---
@@ -23,18 +24,18 @@ Ce projet a pour objectif d’analyser les retards et annulations de vols en 201
 
 ---
 
-## 📁 Structure du projet
+##  Structure du projet
 
 ```
 FlightDelays_ETL_Dashboard/
 │
 ├── data/
 │   ├── raw/                    # Données originales téléchargées depuis Kaggle
-│   │   ├── airlines.csv
+│   │   ├── airlines.csv        # Non inclus (à ajouter manuellement)
 │   │   ├── airports.csv
-│   │   └── flights.csv         ⚠️ Non inclus (à ajouter manuellement)
+│   │   └── flights.csv         
 │   └── processed/              # Données nettoyées et prêtes à l’analyse
-│        ├── airlines_clean.csv
+│        ├── airlines_clean.csv  # générés après exécution du transform.py
 │        ├── airports_clean.csv
 │        ├── flights_clean.csv
 │        └── cancellation_clean.csv
@@ -132,12 +133,6 @@ Ce fichier contient environ **5.8 millions** de lignes et **31 colonnes**. Chaqu
 - Pandas, Numpy
 - Power BI Desktop
 - Apache Airflow 
-
-
-##  Remarque sur les fichiers volumineux
-
-> Le fichier `flights.csv` est trop volumineux pour être hébergé sur GitHub .  
-> Il est volontairement **ignoré via `.gitignore`**.  
 
 ---
 
