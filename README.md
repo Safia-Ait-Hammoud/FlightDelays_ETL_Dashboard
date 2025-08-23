@@ -42,7 +42,8 @@ FlightDelays_ETL_Dashboard/
 ├── etl/                        # Scripts Python pour ETL
 │   ├── extract.py
 │   ├── transform.py
-│   └── load.py
+│   ├─ load.py
+|   └──main.py          
 │
 ├── dashboards/                 # Fichiers Power BI (.pbix)
 │
@@ -127,12 +128,21 @@ Ce fichier contient environ **5.8 millions** de lignes et **31 colonnes**. Chaqu
 
 ---
 
-##  Pré-requis techniques
+##  Utilisation
 
-- Python (>= 3.9)
-- Pandas, Numpy
-- Power BI Desktop
-- Apache Airflow 
+   # Installer les dépendances
+   pip install pandas numpy
+
+   # Ajouter les fichiers CSV bruts dans data/raw/
+      - airlines.csv
+      - airports.csv
+      - flights.csv
+
+   #  Exécuter le pipeline
+      python main.py
+
+   Les fichiers nettoyés seront générés dans data/processed/
+
 
 ---
 
