@@ -4,7 +4,7 @@
 Veuillez les télécharger manuellement depuis Kaggle :
 https://www.kaggle.com/datasets/usdot/flight-delays et les placer dans le dossier : data/raw/
 Les fichiers CSV nettoyés ne sont pas inclus non plus.
-Pour les générer, exécutez le script  : python transform.py
+Pour les générer, exécutez le script  : python main.py
 > ```
 
 ---
@@ -35,7 +35,7 @@ FlightDelays_ETL_Dashboard/
 │   │   ├── airports.csv
 │   │   └── flights.csv         
 │   └── processed/              # Données nettoyées et prêtes à l’analyse
-│        ├── airlines_clean.csv  # générés après exécution du transform.py
+│        ├── airlines_clean.csv  # générés après exécution du main.py
 │        ├── airports_clean.csv
 │        ├── flights_clean.csv
 │        └── cancellation_clean.csv
